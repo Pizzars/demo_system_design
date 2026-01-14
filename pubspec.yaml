@@ -1,0 +1,24 @@
+name: verse_ds
+description: "UI Kit for Flutter apps by Tres Astronautas"
+version: 0.0.1
+publish_to: "none"
+
+environment:
+  sdk: ^3.6.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.17
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  reactive_forms: ^18.1.1
+  table_calendar: ^3.1.3
+  pin_code_fields: ^8.0.1
+  google_maps_flutter: ^2.12.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
